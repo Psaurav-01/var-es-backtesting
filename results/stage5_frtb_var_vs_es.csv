@@ -1,0 +1,6 @@
+tails,VaR99 (in sd),ES975 (in sd),ES975 / VaR99
+Student-t nu=3,2.6216,2.9096,1.1099
+Student-t nu=4,2.6495,2.8239,1.0658
+Student-t nu=5,2.6065,2.7278,1.0466
+Student-t nu=8,2.5084,2.5720,1.0254
+normal,2.3263,2.3378,1.0049

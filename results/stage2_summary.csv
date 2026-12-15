@@ -1,0 +1,4 @@
+model,avg_VaR99_pct,avg_ES975_pct,ES975 / VaR99,breaches_99,expected_99,breach_rate_99_pct,breach_rate_975_pct
+Historical sim,1.7740,1.8605,1.0569,60,47.6900,1.2581,2.8937
+Normal,1.5155,1.5231,1.0051,91,47.6900,1.9082,3.1663
+Student-t,1.7096,1.8422,1.0664,77,47.6900,1.6146,3.3760

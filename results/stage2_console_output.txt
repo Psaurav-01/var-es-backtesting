@@ -1,0 +1,20 @@
+Forecast days: 2007-12-31 to 2026-12-14, 4769 days (first 500 return days are the first window)
+                avg_VaR99_pct  avg_ES975_pct  ES975 / VaR99  breaches_99  expected_99  breach_rate_99_pct  breach_rate_975_pct
+model                                                                                                                         
+Historical sim          1.774          1.861          1.057           60        47.69               1.258                2.894
+Normal                  1.515          1.523          1.005           91        47.69               1.908                3.166
+Student-t               1.710          1.842          1.066           77        47.69               1.615                3.376
+
+Student-t degrees of freedom on the window: median 4.9, range 2.2 to 17.2
+
+HS window sensitivity:
+  window_days first_forecast  days  breach_rate_99_pct  avg_VaR99_pct
+         250     2007-12-31  4769               1.510          1.726
+         500     2007-12-31  4769               1.258          1.774
+        1000     2009-12-23  4269               0.960          1.775
+
+Largest one-day drops in HS VaR99 (a big loss leaving the 500-day window):
+  2022-03-03: VaR99 falls -0.62 pts; the day leaving the window is 2020-03-09 (return -3.45%)
+  2010-09-24: VaR99 falls -0.44 pts; the day leaving the window is 2008-09-29 (return -3.43%)
+  2010-11-09: VaR99 falls -0.29 pts; the day leaving the window is 2008-11-12 (return -2.80%)
+figure saved

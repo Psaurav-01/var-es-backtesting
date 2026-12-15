@@ -1,0 +1,42 @@
+                                            step  rows                   detail
+                                        raw rows  5271 2006-01-03 to 2026-12-15
+dropped: intraday row (fetched before the close)     1               2026-12-15
+              dropped: rows with a missing price     0                         
+                        dropped: duplicate dates     0                         
+                                       rows used  5270 2006-01-03 to 2026-12-14
+
+Returns: 2006-01-04 to 2026-12-14, 5269 days
+
+ series                      SPY         TLT         GLD         EFA   Portfolio
+ann_return_pct           10.481       2.746       9.213       5.226       8.264
+ann_vol_pct              19.231      14.712      18.624      21.272      11.053
+skew                     -0.005       0.083      -0.313      -0.038       0.146
+excess_kurtosis          14.866       3.441       6.179      13.855      11.449
+worst_day_pct           -10.942      -6.668     -10.274     -11.163      -5.888
+worst_day            2020-03-16  2020-03-17  2026-01-30  2008-09-29  2020-03-12
+days_beyond_4sd              38          15          22          49          38
+expected_if_normal        0.334       0.334       0.334       0.334       0.334
+jarque_bera_p               0.0         0.0         0.0         0.0         0.0
+acf1_returns             -0.104      -0.029      -0.021      -0.112      -0.067
+acf1_squared              0.255       0.371       0.125       0.242       0.223
+ljung_box_p_returns         0.0         0.0       0.186         0.0         0.0
+ljung_box_p_squared         0.0         0.0         0.0         0.0         0.0
+
+Correlation (full sample):
+       SPY   TLT   GLD   EFA
+SPY  1.00 -0.30  0.08  0.88
+TLT -0.30  1.00  0.16 -0.28
+GLD  0.08  0.16  1.00  0.18
+EFA  0.88 -0.28  0.18  1.00
+
+Weighted sum of asset vols 18.09% vs portfolio vol 11.05% -> diversification cuts vol by 39%
+
+Correlation by period:
+          2006-2019  2020-2021  2022-2026
+SPY-TLT      -0.42      -0.40       0.10
+SPY-GLD       0.02       0.16       0.19
+SPY-EFA       0.90       0.91       0.80
+GFC Sep08-Mar09: worst day -5.05%, vol 30.6% ann, cum -15.2%
+Covid Feb-Apr20: worst day -5.89%, vol 32.2% ann, cum -1.6%
+2022 rates: worst day -3.35%, vol 15.5% ann, cum -18.6%
+figures saved

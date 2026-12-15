@@ -1,0 +1,7 @@
+,"Lehman, 15 Sep - 31 Oct 2008","Covid, 20 Feb - 31 Mar 2020","2022 rate shock, full year"
+Historical sim,9,8,5
+Normal,12,8,10
+Student-t,11,8,8
+EWMA (0.94),2,6,7
+"GARCH(1,1)-t",2,6,5
+Filtered HS,1,6,2

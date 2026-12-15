@@ -1,0 +1,29 @@
+GARCH(1,1)-t parameters across the 239 refits (median [5%, 95%]):
+               mu: 0.0544 [0.0407, 0.0719]
+            omega: 0.0089 [0.0027, 0.0208]
+            alpha: 0.0924 [0.0470, 0.1562]
+             beta: 0.8891 [0.7981, 0.9428]
+               nu: 7.3967 [5.6690, 12.0850]
+       alpha+beta: 0.9831 [0.9307, 0.9938]
+   half-life days: 40.6569 [9.6465, 110.7863]
+  implied long-run vol: median 10.1% ann.
+
+All six models, forecasts 2007-12-31 to 2026-12-14:
+                avg_VaR99_pct  avg_ES975_pct  breaches_99  breach_rate_99_pct  breach_rate_975_pct  VaR99_day_to_day_change_pct
+model                                                                                                                          
+Historical sim          1.774          1.861           60               1.258                2.894                        0.003
+Normal                  1.515          1.523           91               1.908                3.166                        0.003
+Student-t               1.710          1.842           77               1.615                3.376                        0.002
+EWMA (0.94)             1.441          1.448           90               1.887                3.397                        0.045
+GARCH(1,1)-t            1.515          1.558           73               1.531                3.166                        0.076
+Filtered HS             1.625          1.723           57               1.195                2.726                        0.083
+
+99% VaR breaches inside each crisis window:
+                 Lehman, 15 Sep - 31 Oct 2008  Covid, 20 Feb - 31 Mar 2020  2022 rate shock, full year
+Historical sim                             9                            8                           5
+Normal                                    12                            8                          10
+Student-t                                 11                            8                           8
+EWMA (0.94)                                2                            6                           7
+GARCH(1,1)-t                               2                            6                           5
+Filtered HS                                1                            6                           2
+figure saved

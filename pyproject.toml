@@ -1,0 +1,10 @@
+[project]
+name = "var-es-backtesting"
+version = "0.1.0"
+description = "VaR and Expected Shortfall models and backtests on a real 20-year multi-asset portfolio"
+requires-python = ">=3.10"
+dependencies = ["numpy", "pandas", "scipy", "matplotlib"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

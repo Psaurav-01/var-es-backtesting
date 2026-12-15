@@ -1,0 +1,34 @@
+ES 97.5% backtest and model scorecard, 4769 forecast days, 2000 simulations per model for the Z2 p-value
+
+model                        Historical sim   Normal Student-t EWMA (0.94) GARCH(1,1)-t Filtered HS
+breaches_975                            138      151       161         162          151         130
+expected_975                        119.225  119.225   119.225     119.225      119.225     119.225
+avg_loss / ES on breach days          1.081    1.309     1.154       1.154        1.069        1.01
+Z2                                   -0.252   -0.658    -0.558      -0.568       -0.354      -0.101
+Z2_p                                  0.003      0.0       0.0         0.0          0.0       0.094
+Z2_zone_fixed_T250                    green    green     green       green        green       green
+kupiec_p_99                           0.085      0.0       0.0         0.0        0.001       0.189
+christ_cc_p_99                          0.0      0.0       0.0         0.0          0.0       0.001
+tick_loss_VaR99_x1000                28.791   30.125    30.766      23.112       22.261      22.098
+FZ0_loss_VaR_ES975                    0.722    0.804     0.842       0.535        0.507       0.491
+avg_ES975_pct                         1.861    1.523     1.842       1.448        1.558       1.723
+rank_FZ0                                  4        5         6           3            2           1
+rank_tick                                 4        5         6           3            2           1
+
+VaR 99% vs ES 97.5% for a unit-variance loss:
+          tails  VaR99 (in sd)  ES975 (in sd)  ES975 / VaR99
+Student-t nu=3          2.622          2.910          1.110
+Student-t nu=4          2.649          2.824          1.066
+Student-t nu=5          2.606          2.728          1.047
+Student-t nu=8          2.508          2.572          1.025
+        normal          2.326          2.338          1.005
+
+Z2 by period (0 = right on average, below -0.7 = ES too small):
+                 2008-2009  2010-2019  2020-2021  2022-2026
+Historical sim      -1.39       0.09      -0.96      -0.19
+Normal              -2.45      -0.16      -1.48      -0.59
+Student-t           -2.10      -0.04      -1.73      -0.51
+EWMA (0.94)         -0.20      -0.48      -1.23      -0.63
+GARCH(1,1)-t        -0.28      -0.17      -1.12      -0.45
+Filtered HS          0.09      -0.00      -0.70      -0.13
+figures saved

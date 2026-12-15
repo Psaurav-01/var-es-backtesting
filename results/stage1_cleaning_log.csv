@@ -1,0 +1,6 @@
+step,rows,detail
+raw rows,5271,2006-01-03 to 2026-12-15
+dropped: intraday row (fetched before the close),1,2026-12-15
+dropped: rows with a missing price,0,
+dropped: duplicate dates,0,
+rows used,5270,2006-01-03 to 2026-12-14
